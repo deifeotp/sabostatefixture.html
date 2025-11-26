@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        .header { text-align: center; background: #1a237e; color: white; padding: 20px; }
+        .match { display: flex; justify-content: space-between; margin: 20px 0; padding: 15px; border: 1px solid #ddd; }
+        .team { display: flex; align-items: center; }
+        .logo { width: 40px; height: 40px; border-radius: 50%; margin: 0 10px; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>SABO STATE FOOTBALL COMPETITION</h1>
+        <h2>MATCH DAY 2</h2>
+    </div>
+    
+    <div class="match">
+        <div class="team">
+            <div class="logo" style="background: #8B0000;"></div>
+            <span>QATAR FC</span>
+        </div>
+        <div>VS</div>
+        <div class="team">
+            <span>POPSON FC</span>
+            <div class="logo" style="background: #1e3c72;"></div>
+        </div>
+        <div>3:00 PM</div>
+    </div>
+    
+    <div class="match">
+        <div class="team">
+            <div class="logo" style="background: #228B22;"></div>
+            <span>PREMIER FC</span>
+        </div>
+        <div>VS</div>
+        <div class="team">
+            <span>LHS</span>
+            <div class="logo" style="background: #FF8C00;"></div>
+        </div>
+        <div>4:00 PM</div>
+    </div>
+</body>
+</html>
